@@ -1,0 +1,16 @@
+{
+  "empresa_id": 6,
+  "nome": "Zeta Indústria",
+  "cnpj": "67.890.123/0001-06",
+  "ciclo_vida": "Maduro",
+  "relacionamento": "Muito Lucrativa",
+  "margem_operacional": 0.33,
+  "indice_capitalizacao": 0.12,
+  "descricao": "Opera com margens elevadas e mix saudável de investimento/crédito.",
+  "series": {
+    "despesas": [45000,48000,47000,49000,50000,51000,52000,51000,50000,49000,48000,50000],
+    "recebimentos": [70000,74000,73000,76000,78000,80000,79000,81000,82000,80000,78000,81000],
+    "investimentos": [20000,21000,22000,23000,24000,22000,21000,22000,23000,24000,23000,22000],
+    "creditos": [15000,14000,13000,14000,13000,12000,13000,12000,13000,12000,11000,12000]
+  }
+}

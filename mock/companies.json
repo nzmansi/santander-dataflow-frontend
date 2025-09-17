@@ -1,0 +1,10 @@
+[
+  { "empresa_id": 1, "nome": "Alpha Foods LTDA", "cnpj": "12.345.678/0001-01", "renda_mensal": 850000, "relacionamento": "Muito Lucrativa", "credito": 500000, "status": "Ativo" },
+  { "empresa_id": 2, "nome": "Beta Logística S/A", "cnpj": "23.456.789/0001-02", "renda_mensal": 420000, "relacionamento": "Potencial de Expansão", "credito": 180000, "status": "Ativo" },
+  { "empresa_id": 3, "nome": "Gamma Tech ME", "cnpj": "34.567.890/0001-03", "renda_mensal": 210000, "relacionamento": "Viável", "credito": 75000, "status": "Ativo" },
+  { "empresa_id": 4, "nome": "Delta Atacado", "cnpj": "45.678.901/0001-04", "renda_mensal": 1200000, "relacionamento": "Parceria de Longo Prazo", "credito": 900000, "status": "Ativo" },
+  { "empresa_id": 5, "nome": "Epsilon Varejo", "cnpj": "56.789.012/0001-05", "renda_mensal": 310000, "relacionamento": "Estratégica", "credito": 150000, "status": "Ativo" },
+  { "empresa_id": 6, "nome": "Zeta Indústria", "cnpj": "67.890.123/0001-06", "renda_mensal": 1500000, "relacionamento": "Muito Lucrativa", "credito": 700000, "status": "Ativo" },
+  { "empresa_id": 7, "nome": "Eta Construções", "cnpj": "78.901.234/0001-07", "renda_mensal": 260000, "relacionamento": "Preocupante", "credito": 220000, "status": "Ativo" },
+  { "empresa_id": 8, "nome": "Theta Serviços", "cnpj": "89.012.345/0001-08", "renda_mensal": 480000, "relacionamento": "Estratégica", "credito": 120000, "status": "Ativo" }
+]

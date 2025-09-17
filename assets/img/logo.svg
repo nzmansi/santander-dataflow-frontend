@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="64" viewBox="0 0 220 64" role="img" aria-label="Santander DataFlow">
+  <defs>
+    <style>
+      .a{fill:#d32f2f}
+      .b{fill:#111827;font-family:Inter,Arial;font-weight:700}
+    </style>
+  </defs>
+  <g transform="translate(0,2)">
+    <path class="a" d="M28 0c3 7-6 10-6 18 0 6 6 9 6 17 0-4 4-7 6-11 2-4 2-9-2-14 4 11-8 12-8 20 0 6 4 10 8 14-6-2-18-8-18-19C14 12 24 8 28 0z"></path>
+    <text class="b" x="60" y="22" font-size="20">Santander</text>
+    <text class="b" x="60" y="44" font-size="20">DATAFLOW</text>
+  </g>
+</svg>

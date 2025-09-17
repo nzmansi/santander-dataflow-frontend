@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+    <title>Santander DataFlow</title>
+
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <style>
+      canvas { display:block; width:100%; max-width:100%; }
+      #pie  { height: 480px; }
+      #bars { height: 420px; }
+    </style>
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div class="logo">
+        <img src="assets/img/logo.svg" alt="Santander DataFlow" />
+      </div>
+
+      <nav class="nav">
+        <a href="#/overview" data-link class="nav-btn">Visão Geral</a>
+        <a href="#/partners" data-link class="nav-btn">Nossos Parceiros</a>
+      </nav>
+      <footer class="sidebar-foot">
+        <small>© 2025 • Santander DataFlow</small>
+      </footer>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <!-- Botão de voltar (aparece só na tela de Detalhes) -->
+        <button id="backBtn" class="back-btn" aria-label="Voltar para Nossos Parceiros" title="Voltar">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Voltar</span>
+        </button>
+
+        <h1 id="pageTitle">Visão Geral</h1>
+      </header>
+
+      <section id="app" class="view"></section>
+    </main>
+
+    <!-- Chart.js (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+    <!-- App -->
+    <script type="module" src="assets/js/app.js"></script>
+  </body>
+</html>

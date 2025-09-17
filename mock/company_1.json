@@ -1,0 +1,16 @@
+{
+  "empresa_id": 1,
+  "nome": "Alpha Foods LTDA",
+  "cnpj": "12.345.678/0001-01",
+  "ciclo_vida": "Maduro",
+  "relacionamento": "Muito Lucrativa",
+  "margem_operacional": 0.34,
+  "indice_capitalizacao": 0.12,
+  "descricao": "Margem alta e estável, equilíbrio entre investimento e crédito.",
+  "series": {
+    "despesas": [15000,12000,17000,16000,14000,18000,15500,16500,17500,16000,15000,17000],
+    "recebimentos": [48000,52000,49000,55000,60000,59000,47000,51000,53000,56000,52000,54000],
+    "investimentos": [12000,11000,13000,14000,15000,16000,14000,13000,15000,14000,13000,12000],
+    "creditos": [8000,7000,6000,8000,7000,6000,7000,6000,7000,6000,6000,7000]
+  }
+}

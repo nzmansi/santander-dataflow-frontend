@@ -1,0 +1,16 @@
+{
+  "empresa_id": 3,
+  "nome": "Gamma Tech ME",
+  "cnpj": "34.567.890/0001-03",
+  "ciclo_vida": "Início",
+  "relacionamento": "Viável",
+  "margem_operacional": 0.10,
+  "indice_capitalizacao": 0.35,
+  "descricao": "Empresa nova com investimento próprio alto; margem no limite.",
+  "series": {
+    "despesas": [9000,9500,9800,10000,11000,10500,9800,9700,9900,9950,10000,10100],
+    "recebimentos": [10000,11000,12000,11500,12000,11800,11000,12000,12200,12000,11200,11500],
+    "investimentos": [9000,8500,8000,9500,9000,9200,8700,8600,8300,8200,8100,8000],
+    "creditos": [3000,2500,2200,2600,2400,2300,2200,2100,2200,2000,2100,2200]
+  }
+}

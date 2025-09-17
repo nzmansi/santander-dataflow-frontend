@@ -1,0 +1,16 @@
+{
+  "empresa_id": 4,
+  "nome": "Delta Atacado",
+  "cnpj": "45.678.901/0001-04",
+  "ciclo_vida": "Maduro",
+  "relacionamento": "Parceria de Longo Prazo",
+  "margem_operacional": 0.31,
+  "indice_capitalizacao": 0.05,
+  "descricao": "Cliente consolidado com fluxo estável e baixo risco.",
+  "series": {
+    "despesas": [30000,32000,31000,33000,34000,35000,36000,34000,33000,32000,31000,33000],
+    "recebimentos": [45000,47000,46000,50000,52000,51000,52000,53000,54000,52000,50000,52000],
+    "investimentos": [15000,16000,15000,14000,15000,16000,15000,16000,15000,15000,14000,15000],
+    "creditos": [14000,15000,14000,13000,14000,15000,14000,13000,12000,13000,12000,12000]
+  }
+}
